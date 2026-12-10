@@ -212,7 +212,7 @@ export default function App() {
           <p className="font-script text-3xl text-[#C59B5F]">X&amp;U</p>
           <h2 className="font-script mt-2 text-4xl text-[#541920]">{t.month}</h2>
 
-          <div className="mt-6 grid grid-cols-7 gap-x-1 gap-y-4">
+          <div className="mt-6 grid grid-cols-7 gap-x-1 gap-y-5">
             {t.weekdays.map((w) => (
               <span
                 key={w}
@@ -224,14 +224,14 @@ export default function App() {
             {days.map((d) =>
               d === 15 ? (
                 <span key={d} className="relative flex justify-center">
-                  <span className="badge-float pointer-events-none absolute top-0 left-1/2 z-10 -translate-x-1/2 -translate-y-[115%]">
-                    <span className="relative block rounded-full bg-[#B96A6F] px-3 py-1.5 text-[11px] font-semibold whitespace-nowrap text-white shadow-md shadow-[#541920]/25">
+                  <span className="badge-float pointer-events-none absolute top-0 left-1/2 z-10 -translate-x-1/2 -translate-y-[110%]">
+                    <span className="relative block rounded-full bg-[#B96A6F] px-2.5 py-1 text-[10px] font-semibold whitespace-nowrap text-white shadow-md shadow-[#541920]/25">
                       <CalendarHeart
                         className="mr-1 inline h-3 w-3 align-[-2px]"
                         strokeWidth={1.8}
                       />
                       {t.dateBadge}
-                      <span className="absolute top-full left-1/2 h-0 w-0 -translate-x-1/2 border-x-[6px] border-t-[7px] border-x-transparent border-t-[#B96A6F]" />
+                      <span className="absolute top-full left-1/2 h-0 w-0 -translate-x-1/2 border-x-[5px] border-t-[6px] border-x-transparent border-t-[#B96A6F]" />
                     </span>
                   </span>
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#541920] text-sm font-semibold text-[#F8ECE7] shadow-md shadow-[#541920]/30">
@@ -239,7 +239,7 @@ export default function App() {
                   </span>
                 </span>
               ) : (
-                <span key={d} className="text-sm text-[#541920]/70">
+                <span key={d} className="flex h-9 items-center justify-center text-sm text-[#541920]/70">
                   {d}
                 </span>
               ),
