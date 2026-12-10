@@ -224,8 +224,8 @@ export default function App() {
             {days.map((d) =>
               d === 15 ? (
                 <span key={d} className="relative flex justify-center">
-                  <span className="badge-float pointer-events-none absolute top-0 left-1/2 z-10 -translate-x-1/2 -translate-y-[110%]">
-                    <span className="relative block rounded-full bg-[#B96A6F] px-2.5 py-1 text-[10px] font-semibold whitespace-nowrap text-white shadow-md shadow-[#541920]/25">
+                  <span className="badge-float pointer-events-none absolute -top-9 left-1/2 z-10 -translate-x-1/2">
+                    <span className="relative block rounded-full bg-[#B96A6F] px-2 py-0.5 text-[9.5px] font-semibold whitespace-nowrap text-white shadow-md shadow-[#541920]/25">
                       <CalendarHeart
                         className="mr-1 inline h-3 w-3 align-[-2px]"
                         strokeWidth={1.8}
@@ -239,7 +239,10 @@ export default function App() {
                   </span>
                 </span>
               ) : (
-                <span key={d} className="flex h-9 items-center justify-center text-sm text-[#541920]/70">
+                <span
+                  key={d}
+                  className="flex h-9 items-center justify-center text-sm text-[#541920]/70"
+                >
                   {d}
                 </span>
               ),
