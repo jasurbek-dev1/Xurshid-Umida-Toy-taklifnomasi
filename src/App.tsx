@@ -5,7 +5,7 @@ import Rings from "@/components/Rings";
 import { useMusic } from "@/hooks/useMusic";
 import { strings, type Lang } from "@/i18n";
 
-const HERO_PHOTO = "/hero_photo.jpg";
+const HERO_PHOTO = "/hero-photo.jpg";
 const VENUE_PHOTO =
   "https://images.pexels.com/photos/36028895/pexels-photo-36028895.jpeg?auto=compress&cs=tinysrgb&w=940";
 const MAPS_URL = "https://maps.app.goo.gl/dAXtD5aNcdNQkcS16?g_st=atm";
