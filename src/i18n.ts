@@ -6,10 +6,10 @@ const uz = {
   scrollHint: "PASTGA SURING",
   letterHeading: "Qadrli va muhtaram mehmonimiz!",
   letterP1:
-    "Hayotimizning eng unutilmas va quvonchli kunlaridan biri — nikoh to'yimimizni siz azizlar davrasida o'tkazishni niyat qildik.",
+    "Hayotimizning eng unutilmas va quvonchli kunlaridan biri — nikoh oqshomimizni siz azizlar davrasida o'tkazishni niyat qildik.",
   letterHighlight: "Sizni ushbu baxtli kechamizda ko'rishdan mamnun bo'lamiz.",
   bandInvite:
-    "To'yimimizning fayzli va unutilmas o'tishida aziz mehmonimiz bo'lishingizni chin dildan kutib qolamiz.",
+    "Nikoh kechamizning fayzli va unutilmas o'tishida aziz mehmonimiz bo'lishingizni chin dildan kutib qolamiz.",
   month: "Dekabr",
   weekdays: ["Dsh", "Ssh", "Chsh", "Psh", "Jum", "Shn", "Yak"],
   dateBadge: "15 Dekabr,2026",
